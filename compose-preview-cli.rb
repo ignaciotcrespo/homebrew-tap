@@ -11,7 +11,7 @@ class ComposePreviewCli < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_darwin_amd64.tar.gz"
-      sha256 "e2d09ec6dcc2378848863bea7f35c8ae70702488a40f588e6865105d28a16129"
+      sha256 "5ee71d5da78b16b22d7f46b4a58df50fba754ba0273382de0d675c9166854a0a"
 
       define_method(:install) do
         bin.install "compose-preview"
@@ -19,7 +19,7 @@ class ComposePreviewCli < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_darwin_arm64.tar.gz"
-      sha256 "e21d48bde1211762f90eabe5a8d5776f170ecad63203d353991cdd8363f9aa10"
+      sha256 "5f7a03be695bab786b0cdf09f36a75a72b6e759be358aa04d05662eebff28014"
 
       define_method(:install) do
         bin.install "compose-preview"
@@ -30,14 +30,14 @@ class ComposePreviewCli < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_linux_amd64.tar.gz"
-      sha256 "dac4c4d10d5ec442d7da237bde8c6b5deff373b20bc9812fffa2c42cc206328f"
+      sha256 "420cc75b2e2f95262f36921735e052a7261a0c07107ba714d791900d752dbaf3"
       define_method(:install) do
         bin.install "compose-preview"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_linux_arm64.tar.gz"
-      sha256 "c5b8f06c9684a37e0d1e610ce85707179046b3b0107ea57b2d75dd6fbbe2113b"
+      sha256 "1311624307e8fd442b76c4e34bf23bd2a064972fc6ec08b2b43f999e4010a09c"
       define_method(:install) do
         bin.install "compose-preview"
       end
