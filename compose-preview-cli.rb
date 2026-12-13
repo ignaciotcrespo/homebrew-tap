@@ -5,21 +5,21 @@
 class ComposePreviewCli < Formula
   desc "Terminal UI for browsing and running Jetpack Compose previews without Android Studio"
   homepage "https://github.com/ignaciotcrespo/compose-preview-cli"
-  version "0.4.2"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_darwin_amd64.tar.gz"
-      sha256 "5ee71d5da78b16b22d7f46b4a58df50fba754ba0273382de0d675c9166854a0a"
+      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.5.0/compose-preview-cli_0.5.0_darwin_amd64.tar.gz"
+      sha256 "e95b06f86a3243c8f00e31bc7138b93768fdd0d7f00adc538358aa7aed36ea24"
 
       define_method(:install) do
         bin.install "compose-preview"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_darwin_arm64.tar.gz"
-      sha256 "5f7a03be695bab786b0cdf09f36a75a72b6e759be358aa04d05662eebff28014"
+      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.5.0/compose-preview-cli_0.5.0_darwin_arm64.tar.gz"
+      sha256 "7a06bb96b6cd34cb98c08a1b122321bded0a077481d1c995729160fce5f47564"
 
       define_method(:install) do
         bin.install "compose-preview"
@@ -29,15 +29,15 @@ class ComposePreviewCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_linux_amd64.tar.gz"
-      sha256 "420cc75b2e2f95262f36921735e052a7261a0c07107ba714d791900d752dbaf3"
+      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.5.0/compose-preview-cli_0.5.0_linux_amd64.tar.gz"
+      sha256 "e61b6c5977142b91973e84e83da884165c313d39347ef35f2d11d840c257698a"
       define_method(:install) do
         bin.install "compose-preview"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.4.2/compose-preview-cli_0.4.2_linux_arm64.tar.gz"
-      sha256 "1311624307e8fd442b76c4e34bf23bd2a064972fc6ec08b2b43f999e4010a09c"
+      url "https://github.com/ignaciotcrespo/compose-preview-cli/releases/download/v0.5.0/compose-preview-cli_0.5.0_linux_arm64.tar.gz"
+      sha256 "7f0ddb61aaf2ed2cb7ea0574d11000f6329ce3e46a13bbb501b219a89a7f0a56"
       define_method(:install) do
         bin.install "compose-preview"
       end
